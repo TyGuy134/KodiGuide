@@ -62,5 +62,13 @@ https://peno64.github.io/repository.peno64/
 
 Name it and select "OK":
 
-
+Then enter Add-Ons and select download from zip file
+Point it to where you previously put the repository
+Then click download from repositories
+Click Peno64
+Go to Program addons and install EZ maintenence+
+Press C on it and open settings
+point the restore drive to where you have the release.
+Restore and you will have a full Kodi setup.
+Merry Christmas Suffering
 
